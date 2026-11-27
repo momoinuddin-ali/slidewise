@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/raw/*.csv
+data/raw/*.parquet
+data/cache/*.sqlite
+models/*.joblib
+.DS_Store

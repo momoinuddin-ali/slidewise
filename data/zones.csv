@@ -1,0 +1,14 @@
+zone_id,zone_name,category,state,district,latitude,longitude,gsi_susceptibility,soil_type_ref,elevation_m,slope_deg,soil_clay_pct,soil_sand_pct,notes
+NH37_JORABAT,NH-37 Jorabat,Highway,Assam/Meghalaya,Kamrup Metro / Ri-Bhoi,26.0993,91.8773,3,Lateritic clay-loam,,,,,Gateway bottleneck on NH-27/NH-6; cut-slope failures during heavy rain
+NH40_NONGPOH,NH-40 Nongpoh,Highway,Meghalaya,Ri-Bhoi,25.9022,91.878,3,Weathered gneissic loam,,,,,Shillong-Guwahati corridor (renumbered NH-6); frequent debris slides
+NH52_DIMAPUR,NH-52 Dimapur Corridor,Highway,Nagaland,Chumoukedima / Dimapur,25.815,93.775,3,Friable shale-sandstone,,,,,Dimapur-Kohima highway foothills (Pagla Pahar / NH-29 corridor)
+NH54_SILCHAR,NH-54 Silchar Corridor,Highway,Assam,Cachar / Dima Hasao,24.8333,92.7789,2,Alluvial-colluvial silt,,,,,Barak Valley lifeline toward Aizawl & Lumding (NH-306/NH-27)
+TOWN_CHERRAPUNJI,Cherrapunji (Sohra),Town,Meghalaya,East Khasi Hills,25.2702,91.7323,3,Thin sandy-loam over limestone,,,,,Extreme orographic rainfall escarpment
+TOWN_SHILLONG,Shillong,Town,Meghalaya,East Khasi Hills,25.5788,91.8933,2,Red-yellow loamy quartzite,,,,,Steep urban hill cuts on Shillong Plateau
+TOWN_GUWAHATI,Guwahati Hills,Town,Assam,Kamrup Metro,26.1445,91.7362,2,Residual red lateritic clay,,,,,"Urban hillocks (Noonmati, Kahilipara, Fatasil) with encroachment"
+TOWN_AIZAWL,Aizawl,Town,Mizoram,Aizawl,23.7271,92.7176,3,Soft tertiary shale-siltstone,,,,,High-density ridge city; severe rotational & debris slides
+TOWN_IMPHAL,Imphal Foothills,Town,Manipur,Imphal West / Kangpokpi,24.817,93.9368,2,Alluvial clay / Disang shale,,,,,Valley rim and NH-2/NH-37 supply approaches
+TOWN_KOHIMA,Kohima,Town,Nagaland,Kohima,25.6751,94.1086,3,Fractured Disang shale,,,,,Chronic sinking zones along ridge & NH-2
+STR_SONAPUR,Sonapur Corridor,Stretch,Meghalaya,East Jaintia Hills,25.1155,92.3636,3,Fractured sandstone-shale,,,,,Sonapur Tunnel (NH-6/old NH-44); notorious chronic mudslide choke point
+STR_BYRNIHAT,Byrnihat Stretch,Stretch,Meghalaya,Ri-Bhoi,26.021,91.861,3,Weathered granite-gneiss clay,,,,,Steep road-cut slopes 5 km south of Jorabat on NH-6
+STR_LAITUMKHRAH,Laitumkhrah,Stretch,Meghalaya,East Khasi Hills,25.5706,91.8975,2,Residual quartzite loam,,,,,Dense Shillong residential slope prone to retaining-wall collapses
