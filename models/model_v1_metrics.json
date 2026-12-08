@@ -1,0 +1,46 @@
+{
+  "model_version": "v1.0.0",
+  "features": [
+    "rain_24h_mm",
+    "rain_48h_mm",
+    "rain_72h_mm",
+    "rain_7d_mm",
+    "humidity_mean_pct",
+    "elevation_m",
+    "slope_deg",
+    "relief_500m_m",
+    "soil_clay_pct",
+    "gsi_suscept_proxy",
+    "prior_slides_10km_1yr",
+    "prior_slides_10km_5yr",
+    "prior_slides_25km_all",
+    "days_since_last_slide",
+    "is_monsoon_month"
+  ],
+  "train_rows": 840,
+  "test_rows": 210,
+  "roc_auc": 0.817,
+  "pr_auc": 0.1503,
+  "top_5_features": [
+    {
+      "feature": "rain_72h_mm",
+      "importance": 0.1425
+    },
+    {
+      "feature": "days_since_last_slide",
+      "importance": 0.142
+    },
+    {
+      "feature": "rain_48h_mm",
+      "importance": 0.1232
+    },
+    {
+      "feature": "is_monsoon_month",
+      "importance": 0.1209
+    },
+    {
+      "feature": "rain_7d_mm",
+      "importance": 0.1033
+    }
+  ]
+}
